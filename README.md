@@ -7,11 +7,13 @@
   Building full-stack applications, backend systems, and AI-powered solutions.
 </p>
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/Maruthi0302">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <img src="https://img.shields.io/badge/Hyderabad-India-blue?style=flat&logo=googlemaps&logoColor=white" alt="Location"/>
+  <a href="https://www.linkedin.com/in/thiruven-maruthi-a-8740402ab/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </p>
 
 ---
