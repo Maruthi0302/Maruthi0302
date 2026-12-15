@@ -1,231 +1,183 @@
 
-<!--
-  GitHub Profile README
-  Repository: Maruthi0302/Maruthi0302
--->
-
 <h1 align="center">Hey, I'm Maruthi 👋</h1>
 
-<h3 align="center">
-  Associate Full Stack Developer | AI & GenAI Engineer
-</h3>
+<h3 align="center">Full Stack AI Engineer</h3>
 
 <p align="center">
-  Building full-stack applications, intelligent AI systems,
-  and software that solves real-world problems.
+  Building full-stack applications, backend systems, and AI-powered solutions.
 </p>
 
 <p align="center">
   <a href="https://github.com/Maruthi0302">
-    <img src="https://img.shields.io/badge/GitHub-Maruthi0302-181717?style=flat&logo=github" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://instagram.com/_.maruthi_03">
-    <img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-blue?style=flat&logo=googlemaps&logoColor=white" alt="Location"/>
+  <img src="https://img.shields.io/badge/Hyderabad-India-blue?style=flat&logo=googlemaps&logoColor=white" alt="Location"/>
 </p>
 
 ---
 
 ## About Me
 
-I'm an Associate Full Stack Developer at **AlfredWorks AI**, working across frontend development, backend engineering, API integrations, and AI-powered applications.
+I'm a Full Stack AI Engineer at **AlfredWorks AI**, with experience developing full-stack applications, backend services, microservices, and AI-powered systems.
 
-My interests lie at the intersection of software engineering, Generative AI, machine learning, and intelligent automation.
+I work across frontend and backend development, API integrations, data processing workflows, and application infrastructure.
 
-I enjoy exploring how modern AI technologies can be integrated into practical applications, from retrieval-augmented generation systems to computer vision and financial intelligence.
+I enjoy solving engineering problems, building scalable software, and exploring practical applications of Generative AI.
 
-- 💼 Currently working at **AlfredWorks AI** as an Associate Full Stack Developer.
-- 🔭 Building a **Financial AI Assistant** focused on extracting and analyzing financial information from company 10-K reports.
-- 🧠 Exploring RAG pipelines, AI agents, LLM orchestration, and multi-model architectures.
-- 🚀 Working on computer vision and UAV-related applications, including disaster detection and intelligent path planning.
-- 🌱 Strengthening my foundations in data structures, algorithms, system design, and scalable application development.
-- 🤝 Open to collaborating on Full Stack, AI/ML, Generative AI, and Smart Mobility projects.
+- 💼 Full Stack AI Engineer at **AlfredWorks AI**.
+- ⚙️ Experienced in Python, FastAPI, React.js, REST APIs, and microservices.
+- 🧠 Interested in Generative AI, RAG, NLP, and intelligent automation.
+- ☁️ Experience with Docker, CI/CD pipelines, and Google Cloud Storage.
+- 🌱 Continuously learning about system design, software architecture, and problem solving.
 
 ---
 
-## Tech Stack & Tools
+## Technical Skills
 
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,java,html,css" />
-</p>
-
-### Frontend Development
+**Programming Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
 </p>
 
-### Backend Development & Databases
+**Frontend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres,mysql" />
+  <img src="https://img.shields.io/badge/React.js-61DAFB?style=flat&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white"/>
 </p>
 
-### AI / Machine Learning / Generative AI
+**Backend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat"/>
+  <img src="https://img.shields.io/badge/Microservices-555555?style=flat"/>
 </p>
+
+**Databases**
 
 <p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-Generative%20AI-blueviolet?style=flat" />
-  <img src="https://img.shields.io/badge/ChromaDB-Vector%20Database-FF6F61?style=flat" />
-  <img src="https://img.shields.io/badge/LLMs-AI%20Agents-blue?style=flat" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-Models-yellow?style=flat&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat"/>
 </p>
 
-### Data Science & Analytics
+**AI & Machine Learning**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=numpy,pandas" />
-  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat" />
+  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=flat"/>
+  <img src="https://img.shields.io/badge/RAG-6C63FF?style=flat"/>
+  <img src="https://img.shields.io/badge/NLP-00897B?style=flat"/>
+  <img src="https://img.shields.io/badge/Semantic_Search-1565C0?style=flat"/>
+  <img src="https://img.shields.io/badge/Vector_Retrieval-795548?style=flat"/>
 </p>
 
-### Tools & Platforms
+**Cloud & DevOps**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,arduino" />
-  <img src="https://img.shields.io/badge/Apache%20Tomcat-F8DC75?style=flat&logo=apachetomcat&logoColor=black" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google_Cloud_Storage-4285F4?style=flat&logo=googlecloud&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CI%2FCD-555555?style=flat"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
 </p>
+
+**Software Engineering**
+
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Modular Architecture
+- API Design and Integration
+- Debugging and Data Validation
+- Data Processing
+- Code Reviews
+- Agile Development
+- Production Releases
+
+**Computer Science Fundamentals**
+
+- Database Management Systems (DBMS)
+- Operating Systems
+- Computer Networks
+- Object-Oriented Programming
 
 ---
 
 ## Professional Experience
 
-### Associate Full Stack Developer — AlfredWorks AI
+### Software Engineer — AlfredWorks AI
 
-**2026 – Present**
+**September 2025 – Present**
 
-Working across multiple layers of product development, including:
+- Developed full-stack application features using React.js, FastAPI, and REST APIs.
+- Built and maintained real-time data processing pipelines integrating backend services, external APIs, and PostgreSQL.
+- Implemented GitHub Actions CI/CD pipelines for automated application builds, testing, and deployments.
+- Used Google Cloud Storage for application file and object storage.
+- Contributed to modular microservice architectures and Docker-based deployments.
+- Collaborated through Git-based development, code reviews, debugging, and production releases.
 
-- Developing frontend applications using React and modern JavaScript technologies.
-- Building backend services, APIs, and application integrations.
-- Working with databases and application architecture.
-- Integrating AI capabilities into product workflows.
-- Contributing to deployment, DevOps, and client-facing technical requirements.
+### Backend Developer Intern — Turtil.co
 
-### Backend Developer Intern — Turtil
+**May 2025 – June 2025**
 
-**May 2025 – July 2025**
-
-Worked on Track Generator, a resume-to-job matching application.
-
-- Developed backend services using Python and FastAPI.
-- Implemented resume and job description processing.
-- Explored skill extraction and semantic similarity techniques.
-- Worked with Docker and REST API integrations.
+- Built a containerized resume-job matching microservice using Python, FastAPI, and Docker.
+- Designed backend processing workflows for structured and unstructured data.
+- Implemented validation, semantic matching, and data transformation logic.
+- Developed REST APIs for candidate scoring, recommendation generation, and personalized learning-path workflows.
+- Organized backend functionality into modular services for maintainability and deployment consistency.
 
 ---
 
 ## Featured Projects
 
-### 01. Financial AI Assistant
-**Financial Intelligence | LLMs | Data Extraction**
+### QueryMind AI
+**Python | FastAPI | Docker | Twilio | LiveKit | ChromaDB**
 
-Building an AI-powered financial assistant focused on extracting and analyzing financial information from company 10-K reports.
+An intelligent customer support system integrating real-time voice processing, NLP, and retrieval-based response generation.
 
-- Extracting structured financial information from corporate filings.
-- Exploring automated financial data extraction and analysis.
-- Working towards an intelligent interface for financial research.
-- Exploring financial modeling and LLM-powered insights.
+- Built a real-time backend application using Python and FastAPI.
+- Integrated Twilio Voice APIs and speech-processing services.
+- Designed processing pipelines for request classification and sentiment analysis.
+- Implemented vector-based retrieval using ChromaDB.
+- Integrated API-driven communication services for contextual responses.
 
-### 02. AI-Powered Disaster Detection
-**Computer Vision | YOLO | Python | OpenCV**
+### The Giving Plate
+**React.js | Node.js | Geoapify Maps API**
 
-Exploring computer vision techniques for detecting humans in disaster-affected environments.
+A full-stack food redistribution platform connecting surplus food providers with NGOs.
 
-- Working with YOLO-based object detection models.
-- Experimenting with image and video inference.
-- Exploring detection visualization and confidence-based results.
-- Interested in extending the system towards intelligent monitoring and disaster response.
+- Developed frontend and backend application workflows.
+- Integrated Geoapify Maps API for proximity-based matching.
+- Implemented location-aware discovery of nearby donation centers.
+- Designed modular backend workflows supporting API integration.
 
-### 03. QueryMind — Intelligent AI Customer Support
-**RAG | NLP | ChromaDB | LLMs**
+### Track Generator
+**Python | FastAPI | React.js | Docker**
 
-A multi-model AI customer support system combining retrieval-augmented generation, natural language processing, and intelligent query handling.
+A resume-job matching microservice developed during my Backend Developer Internship at Turtil.
 
-- RAG-based knowledge retrieval using ChromaDB.
-- Semantic search using sentence embeddings.
-- Sentiment analysis using DistilBERT.
-- Query classification and triage using NLP models.
-- LLM-powered response generation using Llama models.
-
-### 04. Track Generator — Resume & Job Matching
-**FastAPI | React | Python | Docker**
-
-A microservice-based application designed to evaluate resume-to-job compatibility.
-
-- Resume and job description processing.
-- Skill extraction and semantic matching.
-- Backend APIs using FastAPI.
-- React-based frontend.
-- Dockerized application architecture.
-
-### 05. PM-KUSUM AI Assistant
-**Generative AI | RAG | LangChain | ChromaDB**
-
-A domain-specific AI assistant designed to answer questions about the PM-KUSUM government scheme using official documentation.
-
-- PDF document ingestion and text extraction.
-- Recursive text chunking and embedding generation.
-- Vector-based semantic retrieval.
-- Context-aware responses using LLMs.
-
-### 06. Giving Plate — AI-Powered Food Redistribution
-**Full Stack Development | AI | Social Impact**
-
-A platform concept focused on connecting food donors with organizations and people who need food.
-
-Developed as part of Hack4SDG at IIT Hyderabad.
-
----
-
-## Research Interests & Areas of Exploration
-
-- Generative AI and Large Language Models
-- Retrieval-Augmented Generation (RAG)
-- AI Agents and Multi-Agent Systems
-- Financial Intelligence and Automated Data Extraction
-- Computer Vision and Object Detection
-- UAV Path Planning and Smart Mobility
-- Machine Learning and Data Science
-- Backend Architecture and Scalable Applications
-
----
-
-## Certifications & Achievements
-
-- **NPTEL — Cloud Computing:** Elite + Silver Certification (79%).
-- **J.P. Morgan — Software Engineering Virtual Experience:** Forage.
-- **Microsoft Learn:** Student Ambassadors Technical Training Plan.
-- **Vishwakarma Awards 2024:** Shortlisted for Stage 3 (Prototype Building) under Smart Mobility.
-- **Hack4SDG — IIT Hyderabad:** Participated with Giving Plate.
-- **Buildverse Hackathon:** Shortlisted.
-- **TechSaksham:** AI Transformative Learning Internship.
+- Built backend services for resume and job description processing.
+- Implemented semantic matching and candidate evaluation workflows.
+- Developed REST APIs for candidate scoring and recommendations.
+- Containerized backend services using Docker.
 
 ---
 
 ## Let's Connect
 
-I'm always interested in connecting with developers, engineers, and people building interesting products and technologies.
-
 <p align="left">
   <a href="https://github.com/Maruthi0302">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/_.maruthi_03">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
----
-
 <p align="center">
-  <i>Building things, solving problems, and learning something new every day.</i>
+  <i>Engineering solutions. Building intelligent systems. Growing every day.</i>
 </p>
